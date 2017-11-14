@@ -2,7 +2,7 @@ Machine Learning Tips and Tricks
 Henri's Learning
 - Learning Wishlist
 - Discussion Questions
-  - AI Advice / Guidance Questions
+  - AI Advice & Guidance Questions
   - AI Opinion
 - Unanswered Questions
   - AI Advice
@@ -18,26 +18,31 @@ Questions and Answers
   - Algorithms Questions
 Henri Ideas
 - Various Ideas
-- What is Important information?
+- What is Important information
 - Expert Front-End Developer
 - Expert Data Miner
-- Expert Deep Learning Researcher/Experimenter
+- Expert Deep Learning Researcher
 - Applying MapReduce to Education
 - Missing Education (WIP)
   * paintbrush, step by step stream of an expert getting sota in OCR
 - Good Talks (WIP)
+Job Application
+- Google Interview Procedure
 Coding Techniques
-- GitHub repo organization: 
+- GitHub Repo Organization
   * python: requirements.txt, Makefile
   * setup.sh, README.md
   * folders: tests (within tests is the same directory structure)
-- Variable Naming Conventions: n_things
+- Variable Naming Conventions
+  * n_things, to_print, to_add, result
   * python: GLOBAL_CONSTANT, variable_name, MyClass
 - Avoiding Bad Code
   * magic variables, flake8
 - Detail-Oriented
   * not necessary
-- Techniques for Production Code: python LRU cache
+- Techniques for Production Code
+  * python LRU cache
+- Time-Saving Script Ideas
 - Coding Process
   * 10 minute plan
   * Think on paper
