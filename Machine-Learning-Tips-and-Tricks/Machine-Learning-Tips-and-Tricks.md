@@ -23,23 +23,30 @@ Measuring Performance
 - Recall, Precision 
 - F1 score 
 - Confusion Matrix 
-  
+
+
 How to Identify Outliers
+
 
 Properties of  Bad Data Sets
 
 - For classification, having many more training examples for one class vs another 
-  
+
+
 Techniques for Constructing Clean, Diverse Data Sets   
-  
+
+
 Practical Uses of K-means
-   
-Plotting A New Data Set 
+
+
+Plotting A New Data Set
+ 
 - Run K-means for multiple k and plot k vs final cost 
 - Henri conjectures: 
   - For each feature, plot a scatter plot of that feature vs the target output 
   - Run dimension reduction (ie tSNE, PCA) and plot the points in 2D where each point has its colour defined by its class  
   - Try logistic regression using only that feature as input and report the accuracy 
+
 
 Plotting results from a random hyperparameter search
 
@@ -53,12 +60,12 @@ Plotting for Deep Learning
   
 Plotting for Reinforcement Learning
 
-    - Episode length over time 
-    - Episode reward over time 
-    - Entropy: dropping down too fast =&gt; policy becoming deterministic =&gt; no exploration =&gt; no learning 
-    - KL Divergence? 
+- Episode length over time 
+- Episode reward over time 
+- Entropy: dropping down too fast =&gt; policy becoming deterministic =&gt; no exploration =&gt; no learning 
+- KL Divergence? 
   
 Practical Reinforcement Learning Advice
 
-    - Nuts and Bolts of RL Experimentation: [https://www.youtube.com/watch?v=8EcdaCk9KaQ](https://www.youtube.com/watch?v=8EcdaCk9KaQ) 
-        - Slides: [https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view](https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view)
+- Nuts and Bolts of RL Experimentation: [https://www.youtube.com/watch?v=8EcdaCk9KaQ](https://www.youtube.com/watch?v=8EcdaCk9KaQ) 
+  - Slides: [https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view](https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view)
