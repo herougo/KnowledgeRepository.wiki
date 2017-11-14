@@ -1,0 +1,52 @@
+Machine Learning Tips and Tricks
+Henri's Learning
+- Learning Wishlist
+- Discussion Questions
+  - AI Advice / Guidance Questions
+  - AI Opinion
+- Unanswered Questions
+  - AI Advice
+  - AI Opinion
+  - Computer Vision
+  - Hypothetical AI - Long Answer
+  - Reinforcement Learning
+  - Short Answer ML Approach
+  - Unsorted
+Questions and Answers
+- Interview Questions and Answers
+  - Machine Learning Questions 1
+  - Algorithms Questions
+Henri Ideas
+- Various Ideas
+- What is Important information?
+- Expert Front-End Developer
+- Expert Data Miner
+- Expert Deep Learning Researcher/Experimenter
+- Applying MapReduce to Education
+- Missing Education (WIP)
+  * paintbrush, step by step stream of an expert getting sota in OCR
+- Good Talks (WIP)
+Coding Techniques
+- GitHub repo organization: 
+  * python: requirements.txt, Makefile
+  * setup.sh, README.md
+  * folders: tests (within tests is the same directory structure)
+- Variable Naming Conventions: n_things
+  * python: GLOBAL_CONSTANT, variable_name, MyClass
+- Avoiding Bad Code
+  * magic variables, flake8
+- Detail-Oriented
+  * not necessary
+- Techniques for Production Code: python LRU cache
+- Coding Process
+  * 10 minute plan
+  * Think on paper
+  * When to commit and what messages
+  * before coding, try writing code without the helper function being implemented already
+- Software Design for Fast ML Coding
+  * This involves software design so that machine learning development takes less lines of code
+  - Helpful Python Utility Module Ideas
+  - Coding Techniques for Popular ML Functionality
+  - Helpful Utility Function Ideas
+  - Interface Conventions for Clean Code
+
