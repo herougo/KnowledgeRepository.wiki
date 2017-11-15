@@ -1,0 +1,21 @@
+- Recording data for reports
+    - option 1: print directly to a file (ie "dataset A accuracy: ...")
+        - what if you need to run on the server?
+        - how do you assure no corrupted files?
+    - option 2: print("*|", ...), copy and paste to Jupyter, then call a function
+        - which formats and uses os.system("open ...")
+        - what if you want a loss history?
+    - **option 3: print a dictionary**
+        - use grep and json.loads and DataFrame to load the data as a DataFrame
+    - option 4: record to pickle
+        - Henri: I've been getting unexpected behaviour with it
+    - option 5:
+        - save 1 json file for each data point
+- Launching experiments in parallel
+- Defining experiments to be run in a queue (continuous experimentation)
+    - idea 1:
+        - define experiments as yaml files
+- General process of building experiment code "from scratch", debugging, running hyperparameter search, and integrating code with deepengine
+- Hyperparameter search
+    - option 1: hyperopt library
+        - interface is constrained (what about custom hyperparameter search methods?)
