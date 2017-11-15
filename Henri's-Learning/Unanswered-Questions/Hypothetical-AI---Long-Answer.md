@@ -5,9 +5,9 @@
 - What would you do with a Google-level amount of computation power and data (eg. 100 GPUs and data of the internet)?
     - _Henri: good data set construction, NLP relationship/vocabulary feedback loop system, image tagger with a massive number of tags, enumeration of datasets/models_
 - What would I do with YouTube's data?
-    - _Henri: _
-        - _create a model for tagging videos with respect to content _
-        - _have an algorithm human feedback loop for suggesting tag types and ontology structure _
-        - _use the algorithms to construct datasets for each content tag _
-        - _for each data set choose a subset of the data to represent the data set _
+    - _Henri:_
+        - _create a model for tagging videos with respect to content_
+        - _have an algorithm human feedback loop for suggesting tag types and ontology structure_
+        - _use the algorithms to construct datasets for each content tag_
+        - _for each data set choose a subset of the data to represent the data set_
         - _for the content tags, construct datasets using video clips_
