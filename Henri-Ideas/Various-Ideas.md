@@ -1,0 +1,27 @@
+- Do you think open-source, state-of-the-art AI code is hard to find and use?
+    - _Henri's answer: I think finding code can be much faster. Let's say you want code for a state-of-the-art bot for Pacman. Many days and even weeks can be spent on reading research papers, Googling, searching on GitHub, implementing from scratch, refactoring code found on GitHub, training models, and other tasks. Finding papers and GitHub repositories can be difficult because it is usually non-trivial to determine what problem it addresses without expertise in the area. Furthermore, when copying code from GitHub, there is no guarantee that the code is even correct. Also, code or crucial implementation details may not even be provided in the research paper. After this work, there is still no guarantee that it is state-of-the-art. This problem is actually addressed by a website idea I thought of called Code Bank._
+
+- Do you think the current machine learning research process could be improved in any way?
+    - _Henri's answer: Yes. Consider a website called Code Bank, a website like Kaggle, but more organized and focused on the solutions being open-source. Let's say you want state-of-the-art accuracy in optical character recognition. Type "optical character recognition" in the search bar and you are directed to a section of the website dedicated to that problem. This section includes:_
+        - _a list of data set links_
+        - _a leaderboard of submitted open-source solutions (no deadline)_
+        - _evaluation results with respect to particular data sets_
+        - _links to important papers (ie can be determined by the top models)_
+        - _link to a starter repository with helper modules and test cases to get started_
+        - _specific instances of OCR (ie handwriting, generating latex)_
+        - _how to contribute data in the proper format_
+
+    - _On the algorithm side, let's say you want to try a variational autoencoder, but you don't know how to implement it or whether it will give good results. Search "variational autoencoder" and you are directed to a section of the website where there is a wrapper class implementation of the algorithm. Copy the code and try it out. Also, if you want to try other implementations, every submission has the same interface so switching implementations is easy._
+    - _This allows high-quality code to found in minutes. Think of how much code gets lost on GitHub and how much more useful it could be if it was submitted and searchable like this? Furthermore, one could methodically seek out problems/algorithms missing adequate implementations and solutions and fill in the gaps. This can even be extended to other computer code like custom heap managers, utility functions, data structures, etc. As more and more code becomes available in the open-source community, why not make it accessible?_
+- Do you think one of the most important qualities for ML practitioners is the number of machine learning problems they can solve with good performance?
+    - _Henri's answer: Yes, I believe that the main purpose of knowing machine learning is to be able to solve problems. Also, knowing how to implement and properly train machine learning systems is crucial. Having solved a large number of machine learning problems, one can apply the techniques and architectures to get good performance on new problems too (even if they are different areas of machine learning)._
+- What kinds of machine learning presentations do you like?
+    - _Henri's answer: I like talks which provide new and interesting information I can directly use to solve problems. Personally, I like to quantify the information of the talk._
+        - _Have I learned anything new?_
+        - _If I was to concisely represent the new knowledge I received, how long would it be in point form notes?_
+        - _Which points can I directly use to solve problems?_
+        - _Do I know enough information to implement the algorithm/architecture myself?_
+- What do you think of utilizing parallel programming paradigms to education? 
+    - _Henri's answer: Yes. Basically, people in a group divide resource links among the group members. Each group member goes through their assigned learning materials then makes point form notes on the material. The notes are then combined so that each group member can learn about each other's area of expertise. The learning would be faster since point form note format is very quick to read and any questions can be answered by the person who learned the material first. Furthermore, the information would be permanently available for future group members._
+- What is your favourite way to learn?
+    - _Henri's answer: Point form lecture-style notes. IMO good point form notes can the perfect balance between conciseness and detail, so they are very efficient to read and understand._
