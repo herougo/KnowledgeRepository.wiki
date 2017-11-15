@@ -12,7 +12,7 @@ This is a collection of general-purpose knowledge and ideas for machine learning
 
 #### To Do
 
-[ ] Add all pages script and page
-[ ] Add parent page link
-[ ] Read as tree
-[ ] Add/modify parent/children page(s)
+- [ ] Add all pages script and page
+- [ ] Add parent page link
+- [ ] Read as tree
+- [ ] Add/modify parent/children page(s)
