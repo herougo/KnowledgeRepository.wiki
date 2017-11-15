@@ -3,7 +3,7 @@ What is the ultimate expert Data Mining Developer like? Here is a list of propos
 #### Capability
 
 - pre-processing/transforming data
-- data set Construction
+- data set construction
   - for a named entity data set, use default text features and built a naive Bayes classifier with 10 examples. then run the algorithm on a data set and use group labeling to determine the true positives
 - automatic pattern recognition 
 - automatic constraint detection
