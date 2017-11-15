@@ -61,6 +61,7 @@
 #### Other Ways to Improve Model Training Speed
 
 - smaller model (ie less parameters)
+- saving weights less often
 
 #### Improving Model Accuracy
 
