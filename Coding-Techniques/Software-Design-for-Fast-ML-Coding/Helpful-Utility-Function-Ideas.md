@@ -1,0 +1,3 @@
+- **custom_shape(arr)** - equivalent to the .shape property, but more generalized to handle tuples of lists of numpy arrays and more
+- **fix_keras_shape(keras_shape)** - take a shape from keras's input_shape or output_shape model properties and return the shape of the expected input
+- **fake_dataset(model)** - given a model, construct a fake data set for testing purposes
