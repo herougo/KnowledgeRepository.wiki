@@ -1,0 +1,5 @@
+- What if a feature(s) has an unusual distribution, but you want it to learn to partition to exploit small and large differences? For example, you have a feature whose values include 1, 2, and 100 among other close values and there is a distinction between data points with feature value 1 vs 2. Simply normalizing by subtracting the mean and dividing by the standard deviation means that 1 and 2 points will now be really close and maybe it would be hard to normally learn the distinction between the 2.
+- Is there a way to train embeddings with respect to distances between embeddings? For example, with facial recognition, for each person, one could try to learn embeddings for each image st 2 embeddings are close for the same face and separated by a minimum margin otherwise. For NLP, you can try to make "person" and "human" close but "human" and "apple" far apart.
+- How to mine Twitter (particularly interpret text while accounting for spelling correction)
+- Is there existing work on theoretical data set construction (ie minimum # of examples to prevent overfitting, choosing examples)
+- Is there a resource which has a long list of text features?
