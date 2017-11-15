@@ -1,0 +1,79 @@
+- Google DeepMind
+    - How does a Bayesian neural network work? How is it trained? (Weight Uncertainty in Neural Networks class)
+    - How does a neural Turing machine work?
+    - How does a differentiable neural computer work and how is it different from the neural Turing machine?
+    - How can I implement and reproduce the results of Google DeepMind's Locomotion paper (link [https://arxiv.org/pdf/1707.02286.pdf](https://arxiv.org/pdf/1707.02286.pdf))?
+    - How does the AlphaGo architecture work?
+    - AlphaGo Zero: [https://deepmind.com/blog/alphago-zero-learning-scratch/](https://deepmind.com/blog/alphago-zero-learning-scratch/)
+    - How does WaveNet work?
+    - How does a memory-augmented neural network work?
+    - DRAW A Recurrent Neural Network For Image Generation [https://arxiv.org/abs/1502.04623](https://arxiv.org/abs/1502.04623)
+    - Spatial Transformer Network [https://arxiv.org/abs/1506.02025](https://arxiv.org/abs/1506.02025)
+- OpenAI
+    - Hindsight Experience Replay - [https://arxiv.org/abs/1707.01495](https://arxiv.org/abs/1707.01495)
+    - Metalearning Shared Hierarchies - [https://arxiv.org/abs/1710.09767](https://arxiv.org/abs/1710.09767)
+- How does policy gradient work?
+- How does an actor-critic system work? What's an example problem where it can be used effectively?
+- How does backpropogation work for a variational autoencoder?
+    - _Henri answer: see page 684 in_ [_http://www.deeplearningbook.org/contents/generative_models.html_](http://www.deeplearningbook.org/contents/generative_models.html)
+- What is the exact pseudocode for Monte Carlo Tree Search?
+    - _Henri answer: see this video for an explanation with psuedocode and an example:_ [_Monte Carlo Tree Search - YouTube_](https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjHgvSTo6rXAhUh0oMKHVTxAcoQtwIIJjAA&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUXW2yZndl7U&usg=AOvVaw2iFQRZ0GZk1vJ5rU0hV3_o)
+- How does a dynamic memory network work?
+- How does a discoGAN work?
+- How does IBM's Jeopardy Watson work?
+- 2017 Starcraft: [https://arxiv.org/pdf/1703.10069.pdf](https://arxiv.org/pdf/1703.10069.pdf)
+- 2013 Starcraft survey: [https://www.cs.mun.ca/~dchurchill/pdf/starcraft_survey.pdf](https://www.cs.mun.ca/~dchurchill/pdf/starcraft_survey.pdf)
+- fast text classification: [https://research.fb.com/wp-content/uploads/2016/07/eacl2017.pdf](https://research.fb.com/wp-content/uploads/2016/07/eacl2017.pdf)
+- Algorithms in TensorForce: [https://github.com/reinforceio/tensorforce](https://github.com/reinforceio/tensorforce)
+    - A3C
+    - Trust Region Policy Optimization (TRPO) with generalised advantage estimation (GAE)
+    - Normalised Advantage functions (NAFs)
+    - DQN/Double-DQN, N-step DQN
+    - Deep Q-learning from Demonstration (DQFD) - [paper](https://arxiv.org/abs/1704.03732)
+    - Proximal Policy Optimisation (PPO) - [paper](https://arxiv.org/abs/1707.06347)
+    - Categorical DQN - [paper](https://arxiv.org/abs/1707.06887)
+- ML Machine Learning-A Probabilistic Perspective: [https://github.com/jonesgithub/book-1/blob/master/ML%20Machine%20Learning-A%20Probabilistic%20Perspective.pdf](https://github.com/jonesgithub/book-1/blob/master/ML%20Machine%20Learning-A%20Probabilistic%20Perspective.pdf)
+    - 2.7 Monte Carlo approximation
+    - 2.8 Information theory (ie entropy, KL divergence, mutual information)
+- Efficient Graph-Based Segmentation paper
+- Performance of optical flow techniques paper
+- Determining optical flow paper
+- (Stanford 3D Object Representation course)
+- (Cornell Computer Vision course)
+- How does Tensorflow's object recognition API work?
+- List of different loss functions (ie Huber loss, mse, etc.)
+- One Model to Learn Them All talk referenced work
+    - Mixture of Experts 
+    - Separable Convolutions
+    - Attention model which won last ImageNet
+    - Concrete (soft argmax)
+- Evolution Strategies: [http://blog.otoro.net/2017/10/29/visual-evolution-strategies/](http://blog.otoro.net/2017/10/29/visual-evolution-strategies/)
+    - Covariance-Matrix Adaptation Evolution Strategy (CMA-ES)
+    - OpenAI-ES
+    - Genetic Algorithms: CoSyNe, ESP, NEAT
+    - REINFORCE-ES / PEPG / NES
+- Learning a non-linear embedding by preserving class neighbourhood structure
+    - [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.124.8635&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.124.8635&rep=rep1&type=pdf)
+    - learn a NN which maps input space to a low dimensional feature space in which KNN performs well
+- Image Hashing Techniques
+- Siamese Networks
+- Variations of Learning
+    - Lifelong Learning
+    - Online Learning
+    - Active Learning
+    - Estimating Uncertainty
+    - Multitask learning
+    - Transfer learning
+    - Metalearning
+    - Curriculum Learning
+    - One-Shot Learning
+    - Zero-Shot Learning
+    - Boosting, Stacking, Ensemble
+    - Semi-Supervised Learning
+- Reinforcement Learning Variations
+    - Separation of Concerns
+    - Self-play
+- Information-Seeking Agents: [https://arxiv.org/abs/1612.02605](https://arxiv.org/abs/1612.02605)
+- What statistics methods are used in Fantasy Sports (also the Moneyball movie)?
+- Web Scraping
+    - What technologies are recommended and how do they work?
