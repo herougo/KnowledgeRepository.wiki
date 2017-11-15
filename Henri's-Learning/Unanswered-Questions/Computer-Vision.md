@@ -1,0 +1,2 @@
+- Let's say you have a data set of images of cats and you want to determine the bounding boxes which contain the cat in the image. The bounding box labels are not available. How do you utilize machine learning to help fill in bounding box labels to minimize the amount of manual work for this task?
+- How would you build a system that can take an image and label each as being part of human (ie all humans in the image have their pixels labeled 1 and other pixels are 0)?
