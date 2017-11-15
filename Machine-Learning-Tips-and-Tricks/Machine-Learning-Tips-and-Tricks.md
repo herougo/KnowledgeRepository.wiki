@@ -1,14 +1,3 @@
-#### Properties of good features
-
-- Henri proposals
-  - Decision boundaries between classes are clear (not mixed) 
-  - Classification can be learned using a linear classifier of the features 
-  - High on a “feature importance” measure 
-  - Hard to overfit on the data using those features 
-  - Have some intuitive interpretation? 
-  - In a “relatively uniform” distribution for defining decision boundaries 
-    - For example, if data has values around 1, 2, and 1000 and there is a key distinction between 1 and 2, normalizing by subtracting the mean and dividing by the standard deviation would mean the distance between them is small 
- 
 #### Measuring Feature Importance
 
 - Run Random Forest and report the feature importance values 
@@ -38,11 +27,11 @@
 
 - 
 
-#### Practical Uses of K-means
+#### Practical Applications of K-means
 
 - 
 
-#### Plotting A New Data Set
+#### What to Plot for a New Data Set
  
 - Run K-means for multiple k and plot k vs final cost 
 - Henri proposals 
@@ -51,18 +40,18 @@
   - Try logistic regression using only that feature as input and report the accuracy 
 
 
-#### Plotting results from a random hyperparameter search
+#### What to Plot for a Set of Hyperparameter Search Results
 
 - 
 
-#### Plotting for Deep Learning
+#### What to Plot for Deep Learning
 
 - Loss function and accuracy over time 
 - Run 1 forward pass through the network and for each layer, display a histogram of the outputs from the forward pass 
   - See slide 45: [http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf) 
 
   
-#### Plotting for Reinforcement Learning
+#### What to Plot for Reinforcement Learning
 
 - Episode length over time 
 - Episode reward over time 
@@ -73,3 +62,15 @@
 
 - Nuts and Bolts of RL Experimentation: [https://www.youtube.com/watch?v=8EcdaCk9KaQ](https://www.youtube.com/watch?v=8EcdaCk9KaQ) 
   - Slides: [https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view](https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view)
+
+#### Properties of good features
+
+- Henri proposals
+  - Decision boundaries between classes are clear (not mixed) 
+  - Classification can be learned using a linear classifier of the features 
+  - High on a “feature importance” measure 
+  - Hard to overfit on the data using those features 
+  - Have some intuitive interpretation? 
+  - In a “relatively uniform” distribution for defining decision boundaries 
+    - For example, if data has values around 1, 2, and 1000 and there is a key distinction between 1 and 2, normalizing by subtracting the mean and dividing by the standard deviation would mean the distance between them is small 
+ 
