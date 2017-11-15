@@ -44,7 +44,7 @@
 - Nuts and Bolts of RL Experimentation: [https://www.youtube.com/watch?v=8EcdaCk9KaQ](https://www.youtube.com/watch?v=8EcdaCk9KaQ) 
   - Slides: [https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view](https://drive.google.com/file/d/0BxXI_RttTZAhc2ZsblNvUHhGZDA/view)
 
-### TensorBoard Tricks
+#### TensorBoard Tricks
 
 - 
 
