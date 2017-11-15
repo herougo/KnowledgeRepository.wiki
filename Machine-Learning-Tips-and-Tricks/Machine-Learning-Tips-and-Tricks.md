@@ -27,6 +27,7 @@ Measuring Performance
 
 How to Identify Outliers
 
+- 
 
 Properties of  Bad Data Sets
 
@@ -35,9 +36,11 @@ Properties of  Bad Data Sets
 
 Techniques for Constructing Clean, Diverse Data Sets   
 
+- 
 
 Practical Uses of K-means
 
+- 
 
 Plotting A New Data Set
  
@@ -50,6 +53,7 @@ Plotting A New Data Set
 
 Plotting results from a random hyperparameter search
 
+- 
 
 Plotting for Deep Learning
 
