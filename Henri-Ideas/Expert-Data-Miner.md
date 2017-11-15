@@ -1,4 +1,4 @@
-What is the ultimate expert Data Miner Developer like? Here is a list of proposed ideas.
+What is the ultimate expert Data Mining Developer like? Here is a list of proposed ideas.
 
 #### Capability
 
