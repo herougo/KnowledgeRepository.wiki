@@ -1,5 +1,6 @@
-Properties of good features
-- Henri conjectures: 
+### Properties of good features
+
+- Henri proposals
         - Decision boundaries between classes are clear (not mixed) 
         - Classification can be learned using a linear classifier of the features 
         - High on a “feature importance” measure 
@@ -12,7 +13,7 @@ Properties of good features
 Measuring Feature Importance
 
 - Run Random Forest and report the feature importance values 
-- Henri 
+- Henri proposals
   - Run logistic regression and report the features in order of the absolute values of the weights 
 
   
@@ -45,7 +46,7 @@ Practical Uses of K-means
 Plotting A New Data Set
  
 - Run K-means for multiple k and plot k vs final cost 
-- Henri conjectures: 
+- Henri proposals 
   - For each feature, plot a scatter plot of that feature vs the target output 
   - Run dimension reduction (ie tSNE, PCA) and plot the points in 2D where each point has its colour defined by its class  
   - Try logistic regression using only that feature as input and report the accuracy 
