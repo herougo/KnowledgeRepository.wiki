@@ -1,11 +1,7 @@
-Welcome to the KnowledgeRepository wiki!
+Welcome to the Knowledge Repository wiki!
 
-TO DO **************
-
-A collection of general-purpose knowledge and ideas for machine learning developers I've accumulated over my learning process.
+This is a collection of general-purpose knowledge and ideas for machine learning developers I've accumulated. 
 
 Mottos
 
 - “What machine learning algorithm I cannot code myself, I do not understand.”
-- (no learning source which grows and focusses on knowledge acquired from jobs)
-Accumulating general-purpose knowledge worthy of sharing
