@@ -1,2 +1,2 @@
-n_things, to_print, to_add, result
-python: GLOBAL_CONSTANT, variable_name, MyClass
+- n_things, to_print, to_add, result, print_every, verbose (0 means no print)
+- python: GLOBAL_CONSTANT, variable_name, MyClass
