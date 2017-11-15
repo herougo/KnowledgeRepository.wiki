@@ -1,0 +1,8 @@
+- **Matplotlib wrapper** - allow plots to be generated in single lines of code
+- **DataFrame Wrapper** - a wrapper class around pandas DataFrame to make the interface more usable
+- **DatasetFileManager** - a class which manages a folder of images for creating label files and restructuring the folder format
+- **Batcher** - a class for converting an iterator of x,y,w tuple into a data generator in the Keras format
+- **TestStreamAndModel** - a function which takes a model and data stream as input and runs basic tests to assure the stream is in the proper format and a batcher can be sent to the model's fit_generator method
+- **Wrapper Classes for Models** - for example, if you have a generative adversarial network model, it would be good to have a GAN class which contains the traditional keras-style functions such as fit, fit_generator, save, load, etc.
+- **Tensorflow syntactic sugar** - this project provides wrapper functions for tensorflow for shorter syntax [https://github.com/buriburisuri/sugartensor](https://github.com/buriburisuri/sugartensor)
+- **Image File Data Generator** - keras has a ImageDataGenerator class with the flow_from_directory function which allows you to create a data generator with data augmentation for keras's fit_generator using image files as the source of the data
