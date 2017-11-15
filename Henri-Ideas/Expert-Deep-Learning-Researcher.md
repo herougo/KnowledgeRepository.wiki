@@ -2,7 +2,7 @@ What is the ultimate expert Deep Learning Researcher like? Here is a list of pro
 
 #### Workflow
 
-- realtime update messages about experiments ("Hey! Good results")
+- realtime update messages about experiments ("Hey! Breakthrough results", "Job 908 crashed ...")
 - multiple open windows
   - nvidia stats, htop stats, realtime plot of loss (ie Tensorboard), terminal with stream of experiment results
 - quick pipeline: model, data stream, accuracy, hyperparameter search
