@@ -1,6 +1,6 @@
 #### Example Variable Names
 
-- n_things, to_print, to_add, result, print_every, verbose (0 means no print)
+- n_values, to_print, to_add, result, print_every, verbose (0 means no print)
 
 #### Variable Name Formatting 
 
