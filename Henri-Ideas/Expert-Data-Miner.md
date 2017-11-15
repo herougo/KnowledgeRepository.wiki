@@ -14,6 +14,7 @@ automatic feature  and constraint proposal
 - automatic feature selection
 - long list of default features
 - automatic visualization
+- web scraping
 
 #### Helper Libraries
 
