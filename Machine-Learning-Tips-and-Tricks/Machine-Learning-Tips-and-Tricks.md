@@ -11,7 +11,8 @@
 - Accuracy per class 
 - Recall, Precision 
 - F1 score 
-- Confusion Matrix 
+- Confusion Matrix
+
 #### What to Plot for a New Data Set
  
 - Run K-means for multiple k and plot k vs final cost 
@@ -47,6 +48,23 @@
 #### TensorBoard Tricks
 
 - 
+
+#### Improving GPU Training Speed
+
+- CPU-disk is a bottleneck
+  - try loading a group of batches from the disk at once into memory, then use that to feed into the GPU
+  - ideally, load from disk in a separate thread
+- use float32 instead of float64 (almost 2x speed up)
+  - cs 231n recommends float32 b/c of space and time
+- if training a particular part of the model, you can just train that then set_weights later
+
+#### Other Ways to Improve Model Training Speed
+
+- smaller model (ie less parameters)
+
+#### Improving Model Accuracy
+
+- [37 Reasons why your Neural Network is not working](https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607)
 
 #### Properties of good features
 
