@@ -19,3 +19,5 @@
 - Hyperparameter search
     - option 1: hyperopt library
         - interface is constrained (what about custom hyperparameter search methods?)
+- grid search
+    - itertools.product(l1, l2, ...) computes the set cross product of l1, l2, ...
