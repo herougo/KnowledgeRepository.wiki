@@ -1,0 +1,13 @@
+- How to build a chatbot which responds like a Facebook friend.
+- Let's say you were given 100 years to implement and train a system which achieves artificial general intelligence (ie be at least able to do everything humans can do). How would you design the architecture? What would be the hardest parts in your opinion? How would you address memory, representing knowledge, real-time perception and action, understanding abstraction, utilizing commen sense, planning, etc? To make things simple, the AGI only perceives via vision in a computer monitor feed. English understanding representation and "common sense" knowledge. 
+    - _Henri Answer: I would have an ontology-based database for common knowledge. Each entity would be organized into frames, where each frame has expected attributes sorted by the frequency of the attribute use._
+- How would you build such an AGI system if you were given a supercomputer with 1000x the storage space and speed to run it? How could this supercomputer make the task easier?
+- What would you do with a Google-level amount of computation power and data (eg. 100 GPUs and data of the internet)?
+    - _Henri: good data set construction, NLP relationship/vocabulary feedback loop system, image tagger with a massive number of tags, enumeration of datasets/models_
+- What would I do with YouTube's data?
+    - _Henri: _
+        - _create a model for tagging videos with respect to content _
+        - _have an algorithm human feedback loop for suggesting tag types and ontology structure _
+        - _use the algorithms to construct datasets for each content tag _
+        - _for each data set choose a subset of the data to represent the data set _
+        - _for the content tags, construct datasets using video clips_
