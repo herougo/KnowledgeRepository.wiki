@@ -1,0 +1,2 @@
+- Let's say you want to take a song and be able to label the sections of the music (ie chorus, opening, verse)? How would you approach this? The main idea would be to exploit the fact that choruses repeat the same melodies. How would you address that choruses may tweak the melodies (ie change certain notes)?
+- Let's say you're given a table of results from a hyperparameter random search with column names batch_size, epoch_size, loss, lr, status, test_acc_mean, train_acc_mean, val_acc_mean. What do you plot?
