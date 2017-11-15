@@ -1,13 +1,13 @@
 ### Properties of good features
 
 - Henri proposals
-        - Decision boundaries between classes are clear (not mixed) 
-        - Classification can be learned using a linear classifier of the features 
-        - High on a “feature importance” measure 
-        - Hard to overfit on the data using those features 
-        - Have some intuitive interpretation? 
-        - In a “relatively uniform” distribution for defining decision boundaries 
-            - For example, if data has values around 1, 2, and 1000 and there is a key distinction between 1 and 2, normalizing by subtracting the mean and dividing by the standard deviation would mean the distance between them is small 
+  - Decision boundaries between classes are clear (not mixed) 
+  - Classification can be learned using a linear classifier of the features 
+  - High on a “feature importance” measure 
+  - Hard to overfit on the data using those features 
+  - Have some intuitive interpretation? 
+  - In a “relatively uniform” distribution for defining decision boundaries 
+    - For example, if data has values around 1, 2, and 1000 and there is a key distinction between 1 and 2, normalizing by subtracting the mean and dividing by the standard deviation would mean the distance between them is small 
 
   
 Measuring Feature Importance
