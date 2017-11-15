@@ -16,3 +16,5 @@ This is a collection of general-purpose knowledge and ideas for machine learning
 - [ ] Add parent page link
 - [ ] Read as tree
 - [ ] Add/modify parent/children page(s)
+- [ ] Detect Broken Links
+- [ ] Replace web urls with links
