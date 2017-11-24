@@ -83,7 +83,7 @@
 
 - 
 
-#### Properties of  Bad Data Sets
+#### Properties of Bad Data Sets
 
 - For classification, having many more training examples for one class vs another 
 
@@ -95,5 +95,22 @@
 #### Practical Applications of K-means
 
 - 
+
+#### Practical Applications of k Nearest Neighbour
+
+- 
+
+#### How to train on a million labelled images
+
+- 
+
+### Labelling Data Quickly
+
+- group labelling
+- Henri proposals
+  - Whatever Jeremy Howard's algorithm in the TED talk is
+  - train a model on the labelled data and for each class, have a human manually mark the incorrect labels
+
+
 
  
