@@ -8,4 +8,3 @@ Home
 - [Henri's Learning](https://github.com/herougo/KnowledgeRepository/wiki/Henri's-Learning)
   - [Learning-Wishlist](https://github.com/herougo/KnowledgeRepository/wiki/Learning-Wishlist)
 - [Henri Ideas](https://github.com/herougo/KnowledgeRepository/wiki/Henri-Ideas)
-- [Unsorted Material](https://github.com/herougo/KnowledgeRepository/wiki/Unsorted-Material)

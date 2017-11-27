@@ -6,6 +6,10 @@ This is a collection of general-purpose knowledge and ideas for machine learning
 
 - “What machine learning algorithm I cannot code myself, I do not understand.”
 
+#### New
+
+- Music Composition, Read Research Papers, Learning Progress
+
 #### Resources
 
 - Formatted Text to Markdown: [http://markitdown.medusis.com](http://markitdown.medusis.com)
