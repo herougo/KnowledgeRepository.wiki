@@ -6,3 +6,4 @@
 - **Wrapper Classes for Models** - for example, if you have a generative adversarial network model, it would be good to have a GAN class which contains the traditional keras-style functions such as fit, fit_generator, save, load, etc.
 - **Tensorflow syntactic sugar** - this project provides wrapper functions for tensorflow for shorter syntax [https://github.com/buriburisuri/sugartensor](https://github.com/buriburisuri/sugartensor)
 - **Image File Data Generator** - keras has a ImageDataGenerator class with the flow_from_directory function which allows you to create a data generator with data augmentation for keras's fit_generator using image files as the source of the data
+- **Dataset class** - store x, y, w in an object with slicing, a shuffle method, appending, splitting, and more
