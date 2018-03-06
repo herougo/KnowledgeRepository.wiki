@@ -3,6 +3,7 @@
 *by: Henri Romel*
 
 *"Find yourself and be comfortable."*
+*"Help the world help itself."*
 
 This is a start-up organization idea I would like to get started.
 
