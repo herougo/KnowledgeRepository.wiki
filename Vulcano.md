@@ -1,5 +1,7 @@
 # Vulcano: a new Organization Idea
 
+*by: Henri Romel*
+
 *"Find yourself and be comfortable."*
 
 This is a start-up organization idea I would like to get started.
@@ -7,7 +9,7 @@ This is a start-up organization idea I would like to get started.
 Details
 - **People in Charge**: No one "CEO". There may be people who handle responsibilities from time to time.
 - **Main Member Responsibilities**: There are just people who handle collecting resources, managing bill payment, and announcements during team meetups.
-- **Recruiting**: I (Henri) personally suggest/approve people.
+- **Recruiting**: I personally suggest/approve people.
 - **Opening party music videos**: Slash, Thor Ragnarok music, LotR Music, Star Trek
 - **Resources to collect**: money (no strings attached), ‎Movie mp4s, ‎open-source game emulators, ‎Music mp3s‎, Linux boxes (for DL experiments), TCG cards
 - **Original size**: 5-20 people?
