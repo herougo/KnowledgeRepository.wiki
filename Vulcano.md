@@ -14,7 +14,10 @@ Details
 - **Resources to collect**: money (no strings attached), ‎Movie mp4s, ‎open-source game emulators, ‎Music mp3s‎, Linux boxes (for DL experiments), TCG cards
 - **Original size**: 5-20 people?
 - **Philosophy**: Life should be easy and fun. If it's not, make changes to make it easier. As a result, it becomes more fun.
-- **Social Education Source**: How to Win Friends and Influence People book by Dale Carnegie.
+- **Some Education Resources**:
+  - **Understanding Social Interaction**: "How to Win Friends and Influence People" book by Dale Carnegie
+  - **General Productivity**: "7 Habits for Highly Effective Teens" by Sean Covey
+  - **Planning Productivity**: planner from "First Things First" by Stephen Covey
 - **Office Location**: Waterloo
 - **Organization Name Origin**: "Vulcan" as in the logical people in Star Trek and "Vulcano" as in volcano.
 - **Starting salary**: $50,000? (it should be enough to live off of)
