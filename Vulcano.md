@@ -6,7 +6,7 @@ This is a start-up organization idea I would like to get started.
 
 Details
 - **People in Charge**: No one "CEO". There may be people who handle responsibilities from time to time.
-Main Member Responsibilities: There are just people who handle collecting resources, managing bill payment, and talking during team meetups.
+- **Main Member Responsibilities**: There are just people who handle collecting resources, managing bill payment, and talking during team meetups.
 - **Recruiting**: I personally suggest/approve people.
 - **Opening party music videos**: Slash, Thor Ragnarok music, LotR Music, Star Trek
 - **Resources to collect**: money (no strings attached), ‎Movie mp4s, ‎open-source game emulators, ‎Music mp3s‎, Linux boxes (for DL experiments), TCG cards
