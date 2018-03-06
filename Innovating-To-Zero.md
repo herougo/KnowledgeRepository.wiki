@@ -1,7 +1,5 @@
 # Innovating to Zero
 
-*by: Henri Romel*
-
 Bill Gates did a TED talk about how he's working on solving poverty and global warming and trying to get the cost of resources to 0. 0 may not be attainable, but it should go as far down as possible. The advantage is that it gets done once, then used forever. I wrote some general and specific goals we can use.
 
 # General
