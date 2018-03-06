@@ -1,0 +1,18 @@
+# Vulcano: a new Organization Idea
+
+*"Find yourself and be comfortable."*
+
+This is a start-up organization idea I would like to get started.
+
+Details
+- **People in Charge**: No one "CEO". There may be people who handle responsibilities from time to time.
+Main Member Responsibilities: There are just people who handle collecting resources, managing bill payment, and talking during team meetups.
+- **Recruiting**: I personally suggest/approve people.
+- **Opening party music videos**: Slash, Thor Ragnarok music, LotR Music, Star Trek
+- **Resources to collect**: money (no strings attached), ‎Movie mp4s, ‎open-source game emulators, ‎Music mp3s‎, Linux boxes (for DL experiments), TCG cards
+- **Original size**: 5-20 people?
+- **Philosophy**: Life should be easy and fun. If it's not, make changes to make it easier. As a result, it becomes more fun.
+- **Social Education Source**: How to Win Friends and Influence People book by Dale Carnegie.
+- **Office Location**: Waterloo
+- **Organization Name Origin**: "Vulcan" as in the logical people in Star Trek and "Vulcano" as in volcano.
+Starting salary: $50,000? (it should be enough to live off of)
