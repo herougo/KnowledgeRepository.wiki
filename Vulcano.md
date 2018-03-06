@@ -15,4 +15,4 @@ Details
 - **Social Education Source**: How to Win Friends and Influence People book by Dale Carnegie.
 - **Office Location**: Waterloo
 - **Organization Name Origin**: "Vulcan" as in the logical people in Star Trek and "Vulcano" as in volcano.
-Starting salary: $50,000? (it should be enough to live off of)
+- **Starting salary**: $50,000? (it should be enough to live off of)
