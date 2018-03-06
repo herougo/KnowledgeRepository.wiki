@@ -11,7 +11,7 @@ Details
 - **Main Member Responsibilities**: There are just people who handle collecting resources, managing bill payment, and announcements during team meetups.
 - **Recruiting**: I personally suggest/approve people.
 - **Opening party music videos**: Slash, Thor Ragnarok music, LotR Music, Star Trek
-- **Resources to collect**: money (no strings attached), ‎movie mp4s, ‎open-source game emulators, ‎music mp3s‎, Linux boxes (for DL experiments), TCG cards
+- **Resources to collect**: money (no strings attached), textbook and University material pdfs, ‎movie mp4s, ‎open-source game emulators, ‎music mp3s‎, Linux boxes (for DL experiments), TCG cards
 - **Original size**: 5-20 people?
 - **Philosophy**: Life should be easy and fun. If it's not, make changes to make it easier. As a result, it becomes more fun.
 - **Some Education Resources**:
