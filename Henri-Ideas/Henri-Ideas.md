@@ -9,5 +9,3 @@
 - [Applying MapReduce to Education](https://github.com/herougo/KnowledgeRepository/wiki/Applying-MapReduce-to-Education)
 - [Missing Education (WIP)](https://github.com/herougo/KnowledgeRepository/wiki/Missing-Education-(WIP))
 - [Good Talks (WIP)](https://github.com/herougo/KnowledgeRepository/wiki/Good-Talks-(WIP))
-- [Vulcano](https://github.com/herougo/KnowledgeRepository/wiki/Vulcano)
-- [Innovating to Zero](https://github.com/herougo/KnowledgeRepository/wiki/Innovating-To-Zero)
