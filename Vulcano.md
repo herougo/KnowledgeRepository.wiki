@@ -15,7 +15,7 @@ Details
   - **Resources to collect**: money (no strings attached), textbook and University material pdfs, ‎movie mp4s, ‎open-source game emulators, ‎music mp3s‎, Linux boxes (for DL experiments), TCG cards
   - **Main Member Responsibilities**: There are just people who handle collecting resources, managing bill payment, and announcements during team meetups.
 - **Members**
-  - **People in Charge**: No one "CEO". There may be people who handle responsibilities from time to time.
+  - **People in Charge**: No one "leader". There may be people who handle responsibilities from time to time.
   - **Recruiting**: I personally suggest/approve people.
 - **Some Education Resources**:
   - **Understanding Social Interaction**: "How to Win Friends and Influence People" book by Dale Carnegie
