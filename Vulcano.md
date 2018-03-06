@@ -8,7 +8,7 @@ This is a start-up organization idea I would like to get started.
 
 Details
 
-- Main Messages
+- **Main Messages**
   - **Philosophy**: Life should be easy and fun. If it's not, make changes to make it easier. As a result, it becomes more fun.
 - **Activities**
   - **Opening party music videos**: Slash, Thor Ragnarok music, LotR Music, Star Trek
