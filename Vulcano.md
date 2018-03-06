@@ -1,7 +1,5 @@
 # Vulcano: a new Organization Idea
 
-*by: Henri Romel*
-
 *"Find yourself and be comfortable."*
 
 *"Help the world help itself."*
