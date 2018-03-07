@@ -21,7 +21,7 @@ Details
   - **Understanding Social Interaction**: "How to Win Friends and Influence People" book by Dale Carnegie
   - **Wisdom**: [Out of Control](https://www.youtube.com/watch?v=yEnU5BBr_7Y) and [Lower Your Expectations](https://www.youtube.com/watch?v=4qtxgvH_e1Y) by Ajahn Brahm
   - **General Productivity**: "7 Habits for Highly Effective Teens" by Sean Covey
-  - **Planning Productivity**: planner from "First Things First" by Stephen Covey
+  - **Planning Productivity**: planner and "urgency vs importance" from "First Things First" by Stephen Covey
 - **Other**
   - **Organization Name Origin**: "Vulcan" as in the logical people in Star Trek and "Vulcano" as in volcano.
   - **Starting salary**: $50,000? (it should be enough to live off of)
