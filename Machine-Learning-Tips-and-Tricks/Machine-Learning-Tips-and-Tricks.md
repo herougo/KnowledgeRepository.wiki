@@ -111,6 +111,8 @@
   - Whatever Jeremy Howard's algorithm in the TED talk is
   - train a model on the labelled data and for each class, have a human manually mark the incorrect labels
 
+### Hyperparameter Tuning
 
+- early stopping patience: if it's too high and there's a lot of noise, it can over shoot the bottom the U-shape
 
  
