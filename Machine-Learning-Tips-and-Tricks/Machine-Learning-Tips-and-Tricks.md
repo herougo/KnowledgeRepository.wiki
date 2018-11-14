@@ -62,6 +62,8 @@
 
 - smaller model (ie less parameters)
 - saving weights less often
+- minimize time between batch updates
+  - having data loaded to memory on a different thread
 
 #### Improving Model Accuracy
 
