@@ -115,4 +115,6 @@
 
 - early stopping patience: if it's too high and there's a lot of noise, it can over shoot the bottom the U-shape
 
- 
+### Dealing with Small/Noisy Data
+
+- Lili suggestion: use Tau score over multiple models with the rankings of the validation scores as well as the test scores
