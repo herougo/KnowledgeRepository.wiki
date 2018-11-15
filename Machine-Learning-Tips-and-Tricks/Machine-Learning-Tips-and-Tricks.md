@@ -30,8 +30,14 @@
 
 - Loss function and accuracy over time 
 - Run 1 forward pass through the network and for each layer, display a histogram of the outputs from the forward pass 
-  - See slide 45: [http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf) 
+  - See slide 45: [http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf)
 
+### Kinds of Deep Learning Plots
+
+- loss
+  - "bouncy loss" could mean noisy/small data
+  - no decrease => not training
+  - U-shape of validation loss means overfitting on the right side
   
 #### What to Plot for Reinforcement Learning
 
