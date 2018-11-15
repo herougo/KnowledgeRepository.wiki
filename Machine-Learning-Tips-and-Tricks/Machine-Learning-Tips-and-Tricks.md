@@ -120,3 +120,14 @@
 ### Dealing with Small/Noisy Data
 
 - Lili suggestion: use Tau score over multiple models with the rankings of the validation scores as well as the test scores
+
+### How to Interpret/use tSNE plots
+
+- Henri proposal
+  - clustering may mean something
+- https://distill.pub/2016/misread-tsne/
+  - hyperparameters matter
+  - cluster sizes mean nothing
+  - distances between clusters might not mean anything
+  - you can see some shapes, sometimes
+  - for topology, you may need more than one plot
