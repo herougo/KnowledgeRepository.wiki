@@ -1,8 +1,8 @@
 #### Measuring Feature Importance
 
 - Run Random Forest and report the feature importance values 
-- Henri proposals
-  - Run logistic regression and report the features in order of the absolute values of the weights 
+- Run logistic regression and report the features in order of the absolute values of the weights 
+- https://blog.datadive.net/selecting-good-features-part-iv-stability-selection-rfe-and-everything-side-by-side/
 
   
 #### Measuring Performance
