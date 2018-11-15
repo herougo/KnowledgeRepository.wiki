@@ -32,7 +32,7 @@
 - Run 1 forward pass through the network and for each layer, display a histogram of the outputs from the forward pass 
   - See slide 45: [http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture6.pdf)
 
-### Kinds of Deep Learning Plots
+#### Kinds of Deep Learning Plots
 
 - loss
   - "bouncy loss" could mean noisy/small data
@@ -112,22 +112,22 @@
 
 - 
 
-### Labelling Data Quickly
+#### Labelling Data Quickly
 
 - group labelling
 - Henri proposals
   - Whatever Jeremy Howard's algorithm in the TED talk is
   - train a model on the labelled data and for each class, have a human manually mark the incorrect labels
 
-### Hyperparameter Tuning
+#### Hyperparameter Tuning
 
 - early stopping patience: if it's too high and there's a lot of noise, it can over shoot the bottom the U-shape
 
-### Dealing with Small/Noisy Data
+#### Dealing with Small/Noisy Data
 
 - Lili suggestion: use Tau score over multiple models with the rankings of the validation scores as well as the test scores
 
-### How to Interpret/use tSNE plots
+#### How to Interpret/use tSNE plots
 
 - Henri proposal
   - clustering may mean something
