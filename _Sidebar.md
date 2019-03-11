@@ -1,7 +1,15 @@
 Home
 
 - [Machine Learning Tips and Tricks](https://github.com/herougo/KnowledgeRepository/wiki/Machine-Learning-Tips-and-Tricks)
-- [Coding Techniques](https://github.com/herougo/KnowledgeRepository/wiki/Coding-Techniques)
+  - [Coding Techniques](https://github.com/herougo/KnowledgeRepository/wiki/Coding-Techniques)
+  - [Avoiding Bad Code](https://github.com/herougo/KnowledgeRepository/wiki/Avoiding-Bad-Code)
+  - [Coding Process](https://github.com/herougo/KnowledgeRepository/wiki/Coding-Process)
+  - [Detail-Oriented](https://github.com/herougo/KnowledgeRepository/wiki/Detail-Oriented)
+  - [GitHub Repo Organization](https://github.com/herougo/KnowledgeRepository/wiki/GitHub-Repo-Organization)
+  - [Software Design for Fast ML Coding](https://github.com/herougo/KnowledgeRepository/wiki/Software-Design-for-Fast-ML-Coding)
+  - [Techniques for Production Code](https://github.com/herougo/KnowledgeRepository/wiki/Techniques-for-Production-Code)
+  - [Time-Saving Script Ideas](https://github.com/herougo/KnowledgeRepository/wiki/Time-Saving-Script-Ideas)
+  - [Variable Naming Conventions](https://github.com/herougo/KnowledgeRepository/wiki/Variable-Naming-Conventions)
 - [Questions and Answers](https://github.com/herougo/KnowledgeRepository/wiki/Questions-and-Answers)
   - [Interview-Questions-and-Answers](https://github.com/herougo/KnowledgeRepository/wiki/Interview-Questions-and-Answers)
 - [Job Application](https://github.com/herougo/KnowledgeRepository/wiki/Job-Application)
