@@ -7,4 +7,8 @@
 
 ### Avoiding Bad Code
 
-flake8, magic variables
+- flake8, magic variables
+
+### Learned Mistakes
+
+- x, y, w tuples may require extra information for some metrics (ie pose estimation PCKh)
