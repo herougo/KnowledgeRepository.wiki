@@ -2,7 +2,7 @@ Home
 
 - [Machine Learning Tips and Tricks](https://github.com/herougo/KnowledgeRepository/wiki/Machine-Learning-Tips-and-Tricks)
 - [Coding Techniques](https://github.com/herougo/KnowledgeRepository/wiki/Coding-Techniques)
-  - [Avoiding Bad Code](https://github.com/herougo/KnowledgeRepository/wiki/Avoiding-Bad-Code)
+  - [Good Coding Practices](https://github.com/herougo/KnowledgeRepository/wiki/Good-Coding-Practices)
   - [Coding Process](https://github.com/herougo/KnowledgeRepository/wiki/Coding-Process)
   - [Detail-Oriented](https://github.com/herougo/KnowledgeRepository/wiki/Detail-Oriented)
   - [GitHub Repo Organization](https://github.com/herougo/KnowledgeRepository/wiki/GitHub-Repo-Organization)
